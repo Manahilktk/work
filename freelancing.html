@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skillist — Freelancing</title>
+
+  <link rel="stylesheet" href="freelancing.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="brand">Skillist</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1 class="headline">Become a Freelance Pro</h1>
+      <p class="sub">Learn how to build your own brand, attract global clients, and earn from your skills anywhere in the world.</p>
+      <div class="hero-ctas">
+        <a href="#why" class="btn ghost">Why Freelancing?</a>
+        <a href="#contact" class="btn primary">Apply Now</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="art-layer"></div>
+    </div>
+  </section>
+
+  <!-- WHY SECTION -->
+  <section id="why" class="why-section">
+    <div class="container narrow">
+      <h2>Why Choose Freelancing?</h2>
+      <div class="grid three">
+        <div class="why-card" data-animate>
+          <div class="why-icon">🌍</div>
+          <h4>Work from Anywhere</h4>
+          <p>All you need is a laptop and internet. Set your own schedule and clients.</p>
+        </div>
+        <div class="why-card" data-animate>
+          <div class="why-icon">💼</div>
+          <h4>Global Clients</h4>
+          <p>Learn to build a strong online profile and work with top international companies.</p>
+        </div>
+        <div class="why-card" data-animate>
+          <div class="why-icon">💸</div>
+          <h4>Unlimited Earning</h4>
+          <p>No salary limits — your skill and effort decide your income!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSES -->
+  <section class="courses">
+    <div class="container">
+      <h2>Our Freelancing Programs</h2>
+      <div class="course-grid">
+        <div class="course-card" data-animate>
+          <h4>Fiverr Mastery</h4>
+          <p>Learn how to create gigs that sell and get clients fast on Fiverr.</p>
+        </div>
+        <div class="course-card" data-animate>
+          <h4>Upwork Success</h4>
+          <p>Build a professional profile, write winning proposals, and get long-term clients.</p>
+        </div>
+        <div class="course-card" data-animate>
+          <h4>Client Communication</h4>
+          <p>Learn how to manage clients, set rates, and handle projects like a pro.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM -->
+  <section id="contact" class="contact-section">
+    <div class="container narrow">
+      <h2>Apply for Freelancing Course</h2>
+      <p class="muted">Fill the form below and our team will contact you soon.</p>
+
+      <form id="contact-form" class="contact-form" novalidate>
+        <div class="row">
+          <input name="fullName" type="text" placeholder="Full Name" required>
+          <input name="email" type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="row">
+          <input name="age" type="number" placeholder="Age" required>
+          <select name="skill" required>
+            <option value="">Your Primary Skill</option>
+            <option>Graphic Design</option>
+            <option>Web Development</option>
+            <option>Content Writing</option>
+            <option>Marketing</option>
+          </select>
+        </div>
+
+        <textarea name="why" rows="4" placeholder="Why do you want to start freelancing?" required></textarea>
+
+        <div class="row actions">
+          <button type="submit" class="btn primary">Apply Now</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+      </form>
+    </div>
+
+    <!-- POPUP -->
+    <div id="successPopup" class="success-popup" aria-live="polite">
+      <div class="success-inner">
+        <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+          <path d="M20 6L9 17l-5-5" stroke="#062032" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div>
+          <strong>Thanks — application received!</strong>
+          <div class="muted">We’ll contact you within 24 hours.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand">Skillist</div>
+        <div class="copy">© <span id="year"></span> Skillist — All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="universal.js"></script>
+  <script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>

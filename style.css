@@ -1,0 +1,377 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #0b0f29, #091833);
+    color: #fff;
+  }
+  
+  /* Navbar */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 70px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(15px);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: gold;
+    letter-spacing: 1px;
+  }
+  
+  nav ul {
+    display: flex;
+    list-style: none;
+  }
+  
+  nav ul li a {
+    color: white;
+    margin: 0 20px;
+    text-decoration: none;
+    transition: 0.3s;
+  }
+  
+  nav ul li a:hover {
+    color: gold;
+  }
+  
+  /* Hero Section */
+  .hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 150px 70px 70px;
+  }
+  
+  .hero-text {
+    max-width: 50%;
+    animation: fadeInLeft 1.2s ease;
+  }
+  
+  .hero-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    color: gold;
+  }
+  
+  .hero-text p {
+    margin: 15px 0;
+    font-size: 18px;
+  }
+  
+  .btn {
+    background: gold;
+    color: #0b0f29;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    transform: scale(1.1);
+    background: #ffdf00;
+  }
+  
+  .hero-img img {
+    width: 400px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px gold;
+    animation: fadeInRight 1.2s ease;
+  }
+  
+  /* Services */
+  .services {
+    padding: 100px 70px;
+    text-align: center;
+  }
+  
+  .services h2 {
+    color: gold;
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  
+  .service-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+  
+  .card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.3s;
+  }
+  
+  .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px gold;
+  }
+  
+  /* CEO Message */
+  .ceo {
+    text-align: center;
+    padding: 80px 50px;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  .ceo h2 {
+    color: gold;
+    font-size: 32px;
+    margin-bottom: 25px;
+  }
+  
+  .ceo p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  /* Reviews */
+  .reviews {
+    text-align: center;
+    padding: 100px 70px;
+  }
+  
+  .reviews h2 {
+    color: gold;
+    margin-bottom: 40px;
+  }
+  
+  .review-box {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    transition: 0.3s;
+  }
+  
+  .review-box:hover {
+    box-shadow: 0 0 20px gold;
+  }
+  
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 50px 20px;
+    background: rgba(255, 255, 255, 0.05);
+  }
+  
+  .footer h2 {
+    color: gold;
+  }
+  
+  .socials a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+  }
+  
+  .socials a:hover {
+    color: gold;
+  }
+  
+  @keyframes fadeInLeft {
+    from { opacity: 0; transform: translateX(-50px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  
+  @keyframes fadeInRight {
+    from { opacity: 0; transform: translateX(50px); }
+    to { opacity: 1; transform: translateX(0); }
+  }
+  /* 🌍 Universal Responsive Design */
+
+/* Make all sections fit smaller screens properly */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Make layout responsive for smaller devices */
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    width: 100%;
+    overflow-x: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  /* Responsive text sizes */
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 3rem);
+  }
+  h2 {
+    font-size: clamp(1.4rem, 3vw, 2.2rem);
+  }
+  p {
+    font-size: clamp(0.9rem, 2vw, 1.1rem);
+    line-height: 1.6;
+  }
+  
+  /* Responsive containers */
+  .container, section, .content {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+  
+  /* Images auto resize */
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 10px;
+  }
+  
+  /* Buttons responsive */
+  button {
+    padding: clamp(10px, 2vw, 14px) clamp(20px, 4vw, 30px);
+    font-size: clamp(0.9rem, 2vw, 1rem);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  
+  /* Footer and nav adjust */
+  footer, header, nav {
+    width: 100%;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  /* Grid or flex fix for all */
+  .flex, .row, .grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Responsive columns */
+  [class*="col-"] {
+    flex: 1 1 100%;
+    padding: 10px;
+  }
+  
+  /* 📱 For tablets */
+  @media (min-width: 600px) {
+    [class*="col-"] {
+      flex: 1 1 48%;
+    }
+  }
+  
+  /* 💻 For laptops/desktops */
+  @media (min-width: 992px) {
+    [class*="col-"] {
+      flex: 1 1 30%;
+    }
+  }
+  
+  /* 📱 Mobile Adjustments */
+  @media (max-width: 600px) {
+    nav ul {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    section, .content {
+      padding: 10px;
+    }
+  
+    footer {
+      font-size: 0.8rem;
+    }
+  
+    input, textarea {
+      width: 100%;
+    }
+  }
+  /* Responsive Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #0a0f2c;
+    flex-wrap: wrap;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    color: #ffd700;
+  }
+  
+  /* Hamburger menu */
+  .menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+  }
+  
+  .menu-toggle span {
+    height: 3px;
+    width: 25px;
+    background: #fff;
+    margin: 4px 0;
+    transition: all 0.4s ease;
+  }
+  
+  /* Mobile */
+  @media (max-width: 768px) {
+    nav ul {
+      flex-direction: column;
+      width: 100%;
+      background: #0a0f2c;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease;
+    }
+  
+    nav ul.active {
+      max-height: 300px;
+    }
+  
+    .menu-toggle {
+      display: flex;
+    }
+  }
+  * {
+    box-sizing: border-box;
+    transition: all 0.3s ease-in-out;
+  }
+  

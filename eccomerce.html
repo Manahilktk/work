@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skillist — Grow Your Online Store</title>
+
+  <!-- AOS for entrance animations -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+  <link rel="stylesheet" href="ecommerce.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" data-aos="fade-down">
+    <div class="brand">Skillist</div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#why">Why Choose Us</a>
+      <a href="#process">Our Process</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Join</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-left" data-aos="fade-right">
+      <h1>Grow Your Online Store with Skillist</h1>
+      <p class="lead">End-to-end e-commerce services — store setup, conversion marketing, and growth strategies that work.</p>
+      <div class="hero-ctas">
+        <a class="btn primary" href="#contact">Get Started</a>
+        <a class="btn ghost" href="#why">Why Skillist?</a>
+      </div>
+
+      <ul class="stats" data-aos="fade-up" data-aos-delay="300">
+        <li><strong>200+</strong><span>Projects</span></li>
+        <li><strong>15M+</strong><span>Impressions</span></li>
+        <li><strong>90+</strong><span>Clients</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-right" data-aos="zoom-in">
+      <div class="card-gloss">
+        <img src="choose-Magenative.png" alt="studio" />
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section id="why" class="section why" data-aos="fade-up">
+    <div class="container">
+      <h2>Discover Our Vision</h2>
+      <p class="sub">We blend premium design with growth-first marketing — practical, measurable, and built to scale.</p>
+
+      <div class="grid three">
+        <article class="feature" data-aos="fade-up" data-aos-delay="100">
+          <div class="icon">🎯</div>
+          <h3>Strategy First</h3>
+          <p>We map the customer journey and prioritize actions that increase revenue fast.</p>
+        </article>
+
+        <article class="feature" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon">🧩</div>
+          <h3>Design That Converts</h3>
+          <p>Delightful product pages and UX that build trust and lift conversions.</p>
+        </article>
+
+        <article class="feature" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon">⚡</div>
+          <h3>Growth Execution</h3>
+          <p>Ads, funnels, email flows, and CRO — we deliver measurable growth.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" class="section process" data-aos="fade-up">
+    <div class="container">
+      <h2>Our Process</h2>
+      <p class="sub">Simple, transparent steps to launch and scale your store.</p>
+
+      <div class="steps">
+        <div class="step" data-aos="fade-right" data-aos-delay="100">
+          <div class="num">01</div>
+          <h4>Discovery</h4>
+          <p>We audit your products, customers and goals.</p>
+        </div>
+
+        <div class="step" data-aos="fade-right" data-aos-delay="200">
+          <div class="num">02</div>
+          <h4>Setup & Design</h4>
+          <p>Store build, product pages, photography and brand kit.</p>
+        </div>
+
+        <div class="step" data-aos="fade-right" data-aos-delay="300">
+          <div class="num">03</div>
+          <h4>Launch & Growth</h4>
+          <p>Ads, funnels, automation and conversion optimization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="section testimonials" data-aos="fade-up">
+    <div class="container">
+      <h2>Hear From Our Clients</h2>
+      <div class="carousel">
+        <blockquote class="testimonial" data-aos="zoom-in" data-aos-delay="100">
+          <p>“Skillist transformed our store — sales doubled within two months. Highly recommended.”</p>
+          <cite>— Shawal Muhammad</cite>
+        </blockquote>
+
+        <blockquote class="testimonial" data-aos="zoom-in" data-aos-delay="200">
+          <p>“Clear process, beautiful design and measurable results.”</p>
+          <cite>— Bushra Tahseen</cite>
+        </blockquote>
+
+        
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT (single form that posts to BOTH Formspree endpoints) -->
+  <section id="contact" class="section contact" data-aos="fade-up">
+    <div class="container narrow">
+      <h2>Join Our E-Commerce Program</h2>
+      <p class="sub">Fill the form — our team will review and reach out within 24 hours.</p>
+
+      <form id="contactForm" novalidate>
+        <div class="row">
+          <input name="fullName" type="text" placeholder="Full name" required />
+          <input name="email" type="email" placeholder="Email address" required />
+        </div>
+
+        <div class="row">
+          <input name="age" type="number" placeholder="Age" min="10" max="120" required />
+          <input name="education" type="text" placeholder="Education (e.g. Intermediate / BBA)" required />
+        </div>
+
+        <textarea name="interest" placeholder="Why are you interested in e-commerce? (short)" rows="4" required></textarea>
+
+        <div class="row actions">
+          <button type="submit" class="btn primary">Submit Application</button>
+          <button type="reset" class="btn ghost">Clear</button>
+        </div>
+
+        <!-- optional metadata to help identify source -->
+        <input type="hidden" name="_subject" value="New E-Commerce Lead — Skillist" />
+      </form>
+
+      <!-- success popup (in-page) -->
+      <div id="successPopup" class="success-popup" role="status" aria-live="polite">
+        <div class="success-inner">
+          <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden>
+            <path d="M20 6L9 17l-5-5" stroke="#062032" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <div>
+            <strong>Thanks — application received</strong>
+            <div class="muted">Our team will contact you within 24 hours.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" data-aos="fade-up">
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand">Skillist</div>
+        <div class="copy">© <span id="year"></span> Skillist — All rights reserved</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="universal.js"></script>
+  <script>
+    AOS.init({duration:700,once:true,offset:60});
+    document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+</body>
+</html>
+
